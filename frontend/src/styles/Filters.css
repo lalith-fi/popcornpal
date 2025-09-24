@@ -1,0 +1,95 @@
+/* Filters section */
+.filters-section {
+    background-color: #f9f9f9; /* Light background */
+    padding: 1.5rem;
+    border-radius: 8px;
+    border: 1px solid #ddd; /* Subtle border for clarity */
+    display: flex;
+    flex-direction: column; /* Stack filter elements vertically */
+    gap: 1.5rem;
+    height: auto; /* Adjust to content */
+    min-height: 80vh; /* Ensure filters extend longer */
+   
+  }
+  
+  .filters-section h3 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 1rem;
+  }
+  
+  /* Filter group styling */
+  .filter-group {
+    display: flex;
+    flex-direction: column; /* Stack items vertically */
+    gap: 0.5rem; /* Space between items */
+  }
+  
+  .filter-group h4 {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #555; /* Slightly darker text */
+  }
+  
+  .filter-options {
+    display: flex;
+    flex-wrap: wrap; /* Wrap buttons to the next line if needed */
+    gap: 2rem; /* Space between buttons */
+  }
+  
+  /* Filter button styling */
+  .filter-button {
+    padding: 0.5rem 1rem;
+    background-color:#ddd;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .filter-button:hover {
+    background-color: #ccc; /* Darker background on hover */
+  }
+  
+  .filter-button.active {
+    background-color:#5C5470;
+    color: white;
+  }
+  
+  /* Apply and clear buttons */
+  .filter-buttons {
+    display: flex;
+    justify-content: space-between; /* Space between the two buttons */
+    gap: 0.5rem !important;
+    margin-top:2rem;
+  }
+  
+  .submit-filters {
+    background-color: #4caf50;
+    color: white;
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: opacity 0.3s ease;
+  }
+  
+  .submit-filters:hover {
+    opacity: 0.8; /* Slight transparency on hover */
+  }
+  
+  .clear-filters {
+    background-color: #f44336;
+    color: white;
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: opacity 0.3s ease;
+  }
+  
+  .clear-filters:hover {
+    opacity: 0.8; /* Slight transparency on hover */
+  }
+  
